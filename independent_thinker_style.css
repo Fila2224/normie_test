@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f3ead7;color:#231c12;font:18px/1.6 'Playfair Display',cursive;min-height:100vh;padding:36px max(18px,calc(50% - 360px));text-align:center}
+h1{font-size:clamp(30px,8vw,62px);line-height:1.2;color:#7a2e0e;margin:8px 0 22px;overflow-wrap:anywhere}
+h2{margin:30px 0 12px;color:#7a2e0e}
+.tenor-gif-embed{max-width:340px;margin:0 auto 22px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+section div{border:3px solid #7a2e0e;background:#fff;color:#161616;padding:14px}
+section span{display:block;font-size:52px}
+blockquote{border:3px dashed #7a2e0e;padding:18px;margin:28px 0}
+a{display:inline-block;color:#7a2e0e;border:3px solid #7a2e0e;border-radius:30px;padding:8px 20px}
+body{border-inline:6px double #231c12}h1{border-block:3px solid;padding:10px}

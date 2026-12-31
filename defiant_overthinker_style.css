@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:linear-gradient(160deg,#2a0a45,#6a0f6a);color:#ffeafd;font:18px/1.6 'Lobster',cursive;min-height:100vh;padding:36px max(18px,calc(50% - 360px));text-align:center}
+h1{font-size:clamp(30px,8vw,62px);line-height:1.2;color:#ff77e1;margin:8px 0 22px;overflow-wrap:anywhere}
+h2{margin:30px 0 12px;color:#ff77e1}
+.tenor-gif-embed{max-width:340px;margin:0 auto 22px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+section div{border:3px solid #ff77e1;background:#fff;color:#161616;padding:14px}
+section span{display:block;font-size:52px}
+blockquote{border:3px dashed #ff77e1;padding:18px;margin:28px 0}
+a{display:inline-block;color:#ff77e1;border:3px solid #ff77e1;border-radius:30px;padding:8px 20px}
+section div{transform:skew(-4deg)}blockquote{border-style:solid;box-shadow:0 0 30px #ff77e1}

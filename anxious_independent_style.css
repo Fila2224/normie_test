@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Glitch&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#1c0d0d;color:#ffe4d6;font:18px/1.6 'Rubik Glitch',cursive;min-height:100vh;padding:36px max(18px,calc(50% - 360px));text-align:center}
+h1{font-size:clamp(30px,8vw,62px);line-height:1.2;color:#ff5a36;margin:8px 0 22px;overflow-wrap:anywhere}
+h2{margin:30px 0 12px;color:#ff5a36}
+.tenor-gif-embed{max-width:340px;margin:0 auto 22px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+section div{border:3px solid #ff5a36;background:#fff;color:#161616;padding:14px}
+section span{display:block;font-size:52px}
+blockquote{border:3px dashed #ff5a36;padding:18px;margin:28px 0}
+a{display:inline-block;color:#ff5a36;border:3px solid #ff5a36;border-radius:30px;padding:8px 20px}
+body{font-family:Arial}h1,h2{font-family:'Rubik Glitch'}h1{animation:z .2s infinite}@keyframes z{50%{translate:4px}}

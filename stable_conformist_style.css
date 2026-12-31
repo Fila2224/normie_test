@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:repeating-linear-gradient(90deg,#3b2418 0 40px,#43291b 40px 80px);color:#fff3df;font:18px/1.6 'Patrick Hand',cursive;min-height:100vh;padding:36px max(18px,calc(50% - 360px));text-align:center}
+h1{font-size:clamp(30px,8vw,62px);line-height:1.2;color:#ffb26b;margin:8px 0 22px;overflow-wrap:anywhere}
+h2{margin:30px 0 12px;color:#ffb26b}
+.tenor-gif-embed{max-width:340px;margin:0 auto 22px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+section div{border:3px solid #ffb26b;background:#fff;color:#161616;padding:14px}
+section span{display:block;font-size:52px}
+blockquote{border:3px dashed #ffb26b;padding:18px;margin:28px 0}
+a{display:inline-block;color:#ffb26b;border:3px solid #ffb26b;border-radius:30px;padding:8px 20px}
+section div{border-radius:30px;background:#f6e2c4}
